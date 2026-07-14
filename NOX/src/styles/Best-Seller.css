@@ -3,9 +3,10 @@
    BEST SELLERS
    ============================================================ */
 .Best-Sellers {
-    height: 612px;
+    min-height: 612px;
     background-color: var(--bg);
     border-bottom: 1px solid var(--border);
+    padding: 40px 60px;
 }
 
 .Best-Sellers .Main-Heding {
@@ -96,4 +97,17 @@
     line-height: 24px;
     font-weight: 500;
     color: var(--accent);
+}
+@media (min-width:501px) and (max-width:1024px) {
+    .Best-Sellers .Seller-card-container {
+        flex-wrap: wrap;
+        gap: 80px;
+    }
+}
+@media (max-width:500px) {
+     .Best-Sellers .Seller-card-container{
+        flex-wrap:wrap ;
+     }
+
+    
 }

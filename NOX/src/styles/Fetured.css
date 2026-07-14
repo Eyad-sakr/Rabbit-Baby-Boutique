@@ -17,7 +17,7 @@
     font-size: 25px;
     font-weight: 400;
     opacity: 0.7;
-    color: var(--primary);
+    color: var(--text);
     text-align: center;
     margin-bottom: 40px;
     padding-top: 10px;
@@ -89,4 +89,11 @@
     display: block;
     padding: 10px;
     font-weight: 500;
+}
+@media (min-width:501px) and (max-width:1024px) {
+    
+    .Featured .Card-container {
+        gap: 90px;
+    }
+    
 }

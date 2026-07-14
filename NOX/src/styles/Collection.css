@@ -153,4 +153,14 @@
     color: var(--accent);
     letter-spacing: 4px;
 }
+@media (max-width:500px) {
+    .Collections .parent .main-text h1 {
+        line-height: 1;
+    }
+    .Collections .Collections-card-con {
+        grid-template-columns: repeat(1,1fr)
+    }
+
+    
+}
 

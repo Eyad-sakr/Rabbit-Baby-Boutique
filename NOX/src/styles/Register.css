@@ -118,4 +118,26 @@ form .submit {
   text-decoration: underline;
 }
 
-
+@media (min-width: 501px) and (max-width: 1024px) {
+    .RegisterPage {
+        grid-template-rows: repeat(4, 366px);
+    }
+    .Sign-Up {
+        grid-area: 2/2;
+    }
+    .panel-left 
+    {
+        grid-area: 1/1/5;
+    }
+    
+}
+@media (max-width:500px) {
+    .panel-left {
+        display: none;
+    }
+    .Sign-Up {
+      position: relative;
+        left: 73px;
+    }
+    
+}

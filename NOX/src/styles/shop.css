@@ -247,22 +247,18 @@
 }
 
 /* ── Shop Responsive ── */
-@media (max-width: 767px) {
+@media (max-width: 500px) {
     .shop {
-        grid-template-columns: 1fr;
-        padding: 16px;
+        grid-template-columns: 300px 1fr;
+    
+    padding-left: 66px;
     }
-
-    .shop .main-heading {
-        grid-column: 1;
-        font-size: 1.5rem;
+    .shop-sidebar {
+        display: none;
     }
-
-    .shop .shop-sidebar { display: none; }
-
     .shop .shop-card-con {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 16px;
+        grid-column:1 ;
     }
+    
 }
 

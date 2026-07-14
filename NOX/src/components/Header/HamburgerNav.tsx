@@ -5,16 +5,20 @@ import { GrHome } from "react-icons/gr";
 import { GiTalk } from "react-icons/gi";
 import { MdOutlineRoundaboutRight } from "react-icons/md";
 
+ type SidebarProps = {
+  isOpen: boolean;
+};
+function HamburgerNav({isOpen}:SidebarProps) {
+ 
 
-function HamburgerNav() {
   return (<>
-<aside style={{display:"none"}}>
-        <div className="sidebar-header"><button className="menu-btn">☰</button>
-                <div className="logo">
+<aside className={isOpen?"Open":""}>
+       <div className="sidebar-header" >
+         <div className="Ham-logo">
                  <h1>NOX</h1>
                  <span>Modern Women Fashion</span>
                 </div>
-        </div>
+       </div>
         <nav className="side-nav">
             <ul>
                 <li><NavLink to="/" className={({isActive})=> isActive ? "active" : ""} ><GrHome/>Home</NavLink></li>

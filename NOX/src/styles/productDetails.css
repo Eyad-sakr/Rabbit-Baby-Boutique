@@ -86,4 +86,25 @@
     background: var(--accent);
     color: var(--primary);
 }
+@media (min-width: 501px) and (max-width: 1024px) {
+    .product-info {
+        height: 47vh;
+    }
+    
+}
+@media (max-width:500px) {
+    .product-details {
+        display: flex;
+        flex-direction: column;
+
+    }
+    .product-images {
+        display: flex;
+        flex-direction: column;
+    }
+    .product-info {
+        height: 40vh;
+    }
+    
+}
 
