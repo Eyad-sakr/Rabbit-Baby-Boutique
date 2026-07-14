@@ -1,18 +1,52 @@
-# React + Vite
+# NOX E-Commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive fashion e-commerce website built with **React**, **TypeScript**, **Vite**, and **CSS**. The project provides a clean shopping experience with a modern UI, reusable components, and a responsive design.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🛍️ Modern fashion store interface
+- 📱 Fully responsive design
+- 🔍 Product browsing
+- ❤️ Wishlist functionality
+- 🛒 Shopping cart
+- 🔄 Reusable React components
+- ⚡ Fast development with Vite
+- 🎨 Clean and modern UI
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- TypeScript
+- Vite
+- HTML5
+- CSS3
 
-Note: This will impact Vite dev & build performances.
+## 📦 Installation
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/your-username/nox-ecommerce.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+cd nox-ecommerce
+
+npm install
+
+npm run dev
+```
+
+## 📸 Preview
+
+Coming Soon...
+
+## 🌐 Live Demo
+
+Coming Soon...
+
+## 🚧 Project Status
+
+This project is currently under active development. New features and improvements will be added regularly.
+
+## 👨‍💻 Author
+
+**Eyad Yasser Sakr**
+
+- GitHub: https://github.com/Eyad-sakr
