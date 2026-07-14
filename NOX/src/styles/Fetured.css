@@ -1,0 +1,92 @@
+
+/* ============================================================
+   FEATURED COLLECTIONS
+   ============================================================ */
+.Featured {
+    min-height: 612px;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 60px;
+}
+
+.Featured .Main-Heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 400;
+    opacity: 0.7;
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 10px;
+}
+
+.Featured .Card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.Featured .Card-container .card {
+    background-color: var(--primary);
+    width: 280px;
+    height: 480px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin: 0;
+}
+
+.Featured .Card-container a {
+    text-decoration: none;
+}
+
+.Featured .Card-container .card .Card-Image-Container {
+    position: relative;
+    width: 100%;
+    height: 415px;
+}
+
+.Featured .Card-container .card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.7s ease;
+}
+
+/* ── Image hover pairs ── */
+.Featured .Card-container .card .Feturedimg1   { opacity: 1; }
+.Featured .Card-container .card .Feturedimg1-2 { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg1   { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg1-2 { opacity: 1; }
+
+.Featured .Card-container .card .Feturedimg2   { opacity: 1; }
+.Featured .Card-container .card .Feturedimg2-2 { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg2   { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg2-2 { opacity: 1; }
+
+.Featured .Card-container .card .Feturedimg3   { opacity: 1; }
+.Featured .Card-container .card .Feturedimg3-3 { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg3   { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg3-3 { opacity: 1; }
+
+.Featured .Card-container .card .Feturedimg4   { opacity: 1; }
+.Featured .Card-container .card .Feturedimg4-4 { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg4   { opacity: 0; }
+.Featured .Card-container .card:hover .Feturedimg4-4 { opacity: 1; }
+
+.Featured .Card-container .card span {
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 10px;
+    color: var(--accent);
+    display: block;
+    padding: 10px;
+    font-weight: 500;
+}

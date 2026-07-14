@@ -1,0 +1,92 @@
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+    height: 361px;
+    background: var(--bg);
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+}
+
+.footer-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary);
+    line-height: 29px;
+    display: flex;
+    margin-top: 48px;
+    margin-left: 80px;
+}
+
+.social-media {
+    text-align: center;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 90px;
+}
+
+.social-media i {
+    font-size: 18px;
+    margin-right: 36px;
+    cursor: pointer;
+    color: var(--primary);
+    transition: 0.3s;
+    padding: 20px;
+}
+
+.social-media i:hover {
+    color: var(--accent);
+}
+
+.footer-content {
+    position: relative;
+    left: 49%;
+    display: flex;
+    top: -78px;
+}
+
+.footer-content h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.footer-content ul {
+    list-style: none;
+    padding: 0;
+    margin-right: 150px;
+    line-height: 30px;
+}
+
+.footer-content ul h4 {
+    color: var(--primary);
+}
+
+.footer-content ul li {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: var(--primary);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-content ul li:hover {
+    color: var(--accent);
+}
+
+.Copyright-Section {
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+    top: -36px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--primary);
+}

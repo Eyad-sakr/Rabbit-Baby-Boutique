@@ -1,0 +1,268 @@
+/* ============================================================
+   SHOP PAGE
+   ============================================================ */
+.shop {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 32px;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    background: var(--bg);
+}
+
+.shop .main-heading {
+    grid-column: span 2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--text);
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+}
+
+/* ── Sidebar ── */
+.shop .shop-sidebar {
+    width: 240px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 20px;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+     grid-column: 1;
+    grid-row: 2;
+}
+
+.shop .shop-sidebar h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.shop .shop-sidebar .Categories {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.shop .shop-sidebar .Categories h2,
+.shop .shop-sidebar .Size h2 {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    margin-bottom: 12px;
+    width: 100%;
+    height: auto;
+    background: transparent;
+    gap: 0;
+}
+
+.shop .shop-sidebar .Categories h2 i,
+.shop .shop-sidebar .Size h2 i {
+    margin-left: 0;
+    font-size: 18px;
+    color: var(--burgundy-deep);
+}
+
+.shop .shop-sidebar ul {
+    list-style: none;
+    width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+}
+
+.shop .shop-sidebar ul li {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--muted);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 4px;
+    transition: all 0.2s ease;
+}
+
+.shop .shop-sidebar ul li:hover {
+    background: rgba(107, 15, 26, 0.05);
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* ── Size Buttons ── */
+.shop .shop-sidebar .SizeButton {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.shop .shop-sidebar .Size button {
+    font-family: 'Montserrat', sans-serif;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-right: 0;
+}
+
+.shop .shop-sidebar .Size button:hover {
+    border-color: var(--burgundy-deep);
+    color: var(--burgundy-mid);
+    background: rgba(107, 15, 26, 0.05);
+}
+
+/* ── Products Grid ── */
+.shop .shop-card-con {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+    align-content: start;
+    grid-column: 2;
+}
+
+/* ── Shop Card ── */
+.shop .shop-card-con .shop-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    height: auto;
+}
+
+.shop .shop-card-con .shop-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(107,15,26,0.1);
+}
+
+/* ── Card Image ── */
+.shop .shop-card-con .shop-card .ImgBox {
+    position: relative;
+    overflow: hidden;
+}
+
+.shop .shop-card-con .shop-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 0;
+    transition: opacity 0.5s ease;
+}
+
+.shop .shop-card-con .shop-card .ImgBox .Hovered-Image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.shop .shop-card-con .shop-card .ImgBox:hover .Hovered-Image { opacity: 1; }
+.shop .shop-card-con .shop-card .ImgBox:hover .Main-Image    { opacity: 0; }
+
+/* ── Card Content ── */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    grid-column: span 4;
+}
+
+.shop .shop-card-con .shop-card h1 {
+    font-family: 'Cormorant Garamond', serif;
+    padding: 12px 16px 4px;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--text);
+    line-height: 1.4;
+}
+
+.shop .shop-card-con .shop-card p {
+    font-family: 'Montserrat', sans-serif;
+    padding: 0 16px 8px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+.shop .shop-card-con .shop-card span {
+    font-family: 'Montserrat', sans-serif;
+    padding: 0 16px 12px;
+    color: var(--burgundy-deep);
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+/* ── Add to Cart Button ── */
+.shop .shop-card-con .shop-card .btn {
+    font-family: 'Montserrat', sans-serif;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--primary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.shop .shop-card-con .shop-card .btn:hover {
+    background: var(--burgundy-mid);
+    transform: translateY(-1px);
+}
+
+/* ── Shop Responsive ── */
+@media (max-width: 767px) {
+    .shop {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .shop .main-heading {
+        grid-column: 1;
+        font-size: 1.5rem;
+    }
+
+    .shop .shop-sidebar { display: none; }
+
+    .shop .shop-card-con {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+

@@ -1,0 +1,183 @@
+/* ============================================================
+   HEADER COMPONENT
+   ============================================================ */
+
+
+
+/* ===== HEADER WRAPPER ===== */
+.Shop-Header {
+  position: relative;
+  border-bottom: 1px solid rgba(107, 15, 26, 0.2);
+}
+
+/* ===== MAIN HEADER ===== */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: transparent;
+}
+
+/* ===== INNER CONTAINER ===== */
+.header-inner {
+  max-width: var(--container);
+  height: var(--header-height);
+  margin: 0 250px;
+  padding: 0 var(--space-5);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+/* ===== LOGO ===== */
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+font-size: var( --space-5);
+  font-weight: 500;
+  color: var(--primary);
+}
+
+/* ===== NAV ===== */
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav ul li a {
+  font-family: 'Montserrat', sans-serif;
+  text-decoration: none;
+  color: var(--primary);
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.nav ul li a:hover {
+  opacity: 0.7;
+}
+
+.nav ul li a.active {
+  color: var(--accent);
+}
+/* ===== Aside =====  */
+aside {
+   /* background: var(--burgundy-deep);
+    position: fixed;
+          top: 0;
+          left: 0;
+          width: 30vh;
+          height: 95vh;
+          z-index: 950;
+         
+          
+          
+          background: var(--burgundy-deep);
+          padding: var(--space-2);
+        display: grid;
+grid-template-columns: repeat(12, 1fr);
+grid-template-rows: repeat(10, 1fr);
+grid-column-gap: 0px;
+grid-row-gap: 0px; */
+/* display: none; */
+}
+
+aside .logo h1 {
+  color: rgba(232, 214, 122, 0.6);;
+font-size: 15px;
+}
+aside .logo span {
+  color: var(--text-muted);
+  font-size: 12px;
+
+}
+aside .sidebar-header button {
+  width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px solid var(--border-mid);
+    background: var(--burgundy-deep);
+    color: var(--gold-muted);
+    cursor: pointer;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+    box-shadow: 0 4px 18px rgba(74, 10, 18, 0.35);
+    margin-left: var(--space-3);
+    margin-right: var(--space-3);
+}
+aside .sidebar-header button:hover{
+  transition: all;
+}
+
+aside .sidebar-header {
+  grid-area: 1 / 1 / 3 / 3;
+  display: flex;
+  padding: var(--space-3);
+  border-bottom: 1px solid  rgba(232, 214, 122, 0.6); ;
+  color: rgb(0, 200, 255);
+}
+aside .side-nav {
+  display: flex;
+}
+aside ul {
+  list-style: none;
+}
+aside ul li a {
+  color: rgba(232, 214, 122, 0.6);
+    font-size: 14px;
+    font-weight: 400;
+  text-decoration: none;
+  margin-left: var(--space-5);
+}
+aside .sidebar-footer{
+  display: flex;
+  flex-direction: column;
+  color: rgba(232, 214, 122, 0.6);
+  position: relative;
+  top: 10px;
+  border-top:  1px solid  rgba(232, 214, 122, 0.6); ;
+
+}
+
+/* ===== RIGHT ACTIONS ===== */
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.header-buttons a {
+  text-decoration: none;
+  
+}
+.header-buttons a button {
+   font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* login / register */
+/* .login,
+.register,
+.header-buttons span {
+ 
+} */
+
+/* cart */
+.cart {
+  font-size: 20px;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+

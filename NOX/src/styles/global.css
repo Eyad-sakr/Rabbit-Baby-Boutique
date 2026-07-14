@@ -1,0 +1,74 @@
+
+
+#NOX-Body, * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, #NOX-Body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ── Container ── */
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+@media (min-width: 768px)  { .container { width: 750px; } }
+@media (min-width: 992px)  { .container { width: 970px; } }
+@media (min-width: 1200px) { .container { width: 1170px; } }
+ 
+#NOX-Body {
+  margin: 0;
+  min-height: 100vh;
+  
+ 
+  position: relative;
+  overflow: hidden;
+}
+ 
+.content {
+  position: relative;
+  z-index: 1;
+}
+ 
+/* ============================================
+   Optional: Animated grid (subtle pulse)
+   ============================================ */
+ 
+@keyframes gridPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+ 
+body.animated {
+  animation: gridPulse 6s ease-in-out infinite;
+}
+
+
+
+
+
+
+
+
+
+

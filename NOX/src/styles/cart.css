@@ -1,0 +1,240 @@
+
+/* ============================================================
+   CART PAGE
+   ============================================================ */
+.Cart {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 24px;
+    background: var(--bg);
+}
+
+.Cart .Main-Heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 40px;
+    letter-spacing: 0.02em;
+}
+
+.Cart-container {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 32px;
+    align-items: start;
+}
+
+/* ── Cart Card ── */
+.Cart-card {
+    display: grid;
+    grid-template-columns: 100px 1fr auto auto auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 24px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.Cart-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.Cart-card img {
+    width: 90px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: var(--cream-dark);
+}
+
+.Cart-card h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text);
+    margin: 0;
+}
+
+.Cart-card span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* ── Quantity ── */
+.Quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--cream-dark);
+    border-radius: 8px;
+    padding: 6px 12px;
+}
+
+.Quantity button {
+    font-family: 'Montserrat', sans-serif;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    color: var(--burgundy-deep);
+    cursor: pointer;
+    font-weight: 700;
+    padding: 0 4px;
+    transition: opacity 0.2s;
+}
+
+.Quantity button:hover { opacity: 0.7; }
+
+.Quantity-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+    color: var(--text);
+}
+
+/* ── Delete Button ── */
+.DelteCartItem {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--muted);
+    font-size: 1.1rem;
+    padding: 8px;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.DelteCartItem:hover {
+    color: var(--burgundy-deep);
+    background: rgba(107, 15, 26, 0.05);
+}
+
+/* ── Order Summary ── */
+.OrderSummry {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    position: sticky;
+    top: 100px;
+    text-align: center;
+}
+
+.OrderSummry .main-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text);
+    display: block;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.OrderSummry .price {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.OrderSummry .price p {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+.OrderSummry .Total {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.OrderSummry .Total p {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.OrderSummry .Total button {
+    font-family: 'Montserrat', sans-serif;
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: var(--accent);
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.OrderSummry .Total button:hover {
+    background: var(--burgundy-deep);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(107, 15, 26, 0.25);
+}
+
+/* ── Empty Cart ── */
+.empty-cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    gap: 16px;
+    color: var(--muted);
+}
+
+.empty-cart svg {
+    color: var(--border);
+}
+
+.empty-cart h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text);
+    margin: 0;
+}
+
+.empty-cart a {
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 8px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: var(--accent);
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+}
+
+.empty-cart a:hover {
+    background: var(--burgundy-deep);
+    transform: translateY(-1px);
+}
