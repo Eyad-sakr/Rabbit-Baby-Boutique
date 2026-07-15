@@ -73,6 +73,14 @@ npm run preview
 | Accent      | Gold (`#D4AF37`)               |
 | Typography  | Cormorant Garamond (headings)  |
 | Layout      | Split-panel, editorial spacing |
+Contact
+
+
+Contact
+
+Live Site: [add link here]
+Portfolio: [add link here]
+Get in Touch (WhatsApp): [add link here]
 
 ## License
 
