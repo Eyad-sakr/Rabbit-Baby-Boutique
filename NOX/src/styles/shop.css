@@ -251,7 +251,7 @@
     .shop {
         grid-template-columns: 300px 1fr;
     
-    padding-left: 66px;
+    padding-inline: 45px;
     }
     .shop-sidebar {
         display: none;

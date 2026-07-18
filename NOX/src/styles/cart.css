@@ -261,8 +261,9 @@
     flex-wrap: wrap;
     }
     .Cart-card {
-        padding-left: 15px;
+      padding-left: 15px;
         gap: 10px;
+        margin-inline: -19px;
     }
     .OrderSummry {
         width: -webkit-fill-available;

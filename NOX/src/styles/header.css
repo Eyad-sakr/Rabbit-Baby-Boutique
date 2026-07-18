@@ -121,7 +121,7 @@ aside .sidebar-header {
     padding: var(--space-3);
     border-bottom: 1px solid rgba(232, 214, 122, 0.6);
     color: rgb(0, 200, 255);
-    height: 65px;
+    height: 70px;
 }
 aside .side-nav {
   display: flex;
@@ -139,7 +139,7 @@ aside ul li a {
     text-decoration: none;
     transition: all ease 0.3s;
 }
-aside .side-nav ul li a::after {
+/* aside .side-nav ul li a::after {
   content: '';
   position: absolute;
   left: 16px;
@@ -148,7 +148,7 @@ aside .side-nav ul li a::after {
   height: 1px;
   background-color: #f5e6c8;
   transition: width 0.3s ease;
-}
+} */
 
 aside .side-nav ul li a:hover,
 aside ul li a.active {
@@ -173,7 +173,7 @@ aside .sidebar-footer{
 
 }
 aside .sidebar-footer span:not(:last-child){
-  margin-top: 15px;
+  margin-top: 10px;
 }
 aside .sidebar-footer span {
   display: flex;
@@ -222,8 +222,8 @@ aside .sidebar-footer span svg {
 }
 .menu-btn.active {
   color: rgba(232, 214, 122, 0.6);
-  position: relative;
-  left: 130px;
+  position: fixed;
+  left: 190px;
   transition: all ease 0.3s;
 }
 
@@ -255,8 +255,8 @@ aside .sidebar-footer span svg {
     display: none;
   }
   .menu-btn.active {
-    left: 110px;
-    top: -10px;
+   left: 110px;
+        top: 17px;
   }
   aside {
     transform: translateX(-40vw);
