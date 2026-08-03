@@ -12,17 +12,17 @@ NOX is a concept e-commerce frontend for a luxury womenswear brand ("We sell art
 
 ## 🖼️ Preview
 
-| Home                                                | Shop                                                |
-| --------------------------------------------------- | --------------------------------------------------- |
-| ![Home](./NOX/dist/assets/ScreenShots/nox-Home.png) | ![Shop](./NOX/dist/assets/ScreenShots/nox-Shop.png) |
+| Home                                    | Shop                                    |
+| --------------------------------------- | --------------------------------------- |
+| ![Home](./NOX/ScreenShots/nox-Home.png) | ![Shop](./NOX/ScreenShots/nox-Shop.png) |
 
-| Product Detail                                            | Cart                                                |
-| --------------------------------------------------------- | --------------------------------------------------- |
-| ![Product](./NOX/dist/assets/ScreenShots/nox-Product.png) | ![Cart](./NOX/dist/assets/ScreenShots/nox-Cart.png) |
+| Product Detail                                | Cart                                    |
+| --------------------------------------------- | --------------------------------------- |
+| ![Product](./NOX/ScreenShots/nox-Product.png) | ![Cart](./NOX/ScreenShots/nox-Cart.png) |
 
-| Sign In                                              | Collection                                                  |
-| ---------------------------------------------------- | ----------------------------------------------------------- |
-| ![Sign In](./NOX/dist/assets/ScreenShots/SignIn.png) | ![Collection](./NOX/dist/assets/ScreenShots/collection.png) |
+| Sign In                                  | Collection                                      |
+| ---------------------------------------- | ----------------------------------------------- |
+| ![Sign In](./NOX/ScreenShots/SignIn.png) | ![Collection](./NOX/ScreenShots/collection.png) |
 
 ## 🚀 Features
 
