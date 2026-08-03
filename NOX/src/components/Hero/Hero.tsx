@@ -5,7 +5,7 @@ function Hero({onShopNow}:Heroprop) {
 
     return (
         <div className="hero">
-            <video muted  loop autoPlay  src="/imges\mixkit-woman-in-a-red-dress-viewed-from-below-with-the-18213-hd-ready.mp4"></video>
+            <video muted  loop autoPlay   playsInline src="/imges\mixkit-woman-in-a-red-dress-viewed-from-below-with-the-18213-hd-ready.mp4"></video>
            <div className="image-text">
            Wear Statement Pieces
            <p>
